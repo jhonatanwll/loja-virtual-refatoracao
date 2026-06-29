@@ -1,18 +1,4 @@
 // App — monta a página da Loja Virtual compondo todos os componentes.
-import Cabecalho from "./Cabecalho";
-import Logo from "./Logo";
-import SeloFreteGratis from "./SeloFreteGratis";
-import BarraBusca from "./BarraBusca";
-import FiltroPreco from "./FiltroPreco";
-import CardProduto from "./CardProduto";
-import TagCategoria from "./TagCategoria";
-import Avaliacao from "./Avaliacao";
-import SeletorQuantidade from "./SeletorQuantidade";
-import BotaoAdicionarCarrinho from "./BotaoAdicionarCarrinho";
-import Acordeao from "./Acordeao";
-import Abas from "./Abas";
-import FormularioNewsletter from "./FormularioNewsletter";
-import Rodape from "./Rodape";
 import "./App.css";
 
 const produtos = [

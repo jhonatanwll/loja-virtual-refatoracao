@@ -2,7 +2,7 @@ import { useState } from "react";
 
 // SeletorQuantidade — escolhe a quantidade de um item (mínimo 1).
 // Sem props. Os botões "−" e "+" alteram o número exibido.
-export default function SeletorQuantidade() {
+export function SeletorQuantidade() {
   const [quantidade, setQuantidade] = useState(1);
 
   function aumentar() {

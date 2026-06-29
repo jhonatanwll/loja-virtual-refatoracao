@@ -2,7 +2,7 @@ import { useState } from "react";
 
 // FormularioNewsletter — captura um e-mail e avisa o pai ao enviar.
 // Props: onInscrever (function) — recebe o e-mail digitado.
-export default function FormularioNewsletter({ onInscrever }) {
+export function FormularioNewsletter({ onInscrever }) {
   const [email, setEmail] = useState("");
 
   function enviar(evento) {

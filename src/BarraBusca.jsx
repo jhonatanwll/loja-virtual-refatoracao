@@ -2,7 +2,7 @@ import { useState } from "react";
 
 // BarraBusca — campo de busca controlado pelo estado.
 // Sem props. Mostra o termo digitado abaixo do campo.
-export default function BarraBusca() {
+export function BarraBusca() {
   const [termo, setTermo] = useState("");
 
   return (

@@ -1,6 +1,6 @@
 // Cabecalho — topo da loja: título da marca e navegação.
 // Sem props. Renderiza um <header> (papel "banner") com o título "Loja Virtual".
-export default function Cabecalho() {
+export function Cabecalho() {
   return (
     <header>
       <h1>Loja Virtual</h1>

@@ -1,6 +1,6 @@
 // FiltroPreco — seletor de faixa de preço que avisa o pai ao mudar.
 // Props: onFiltrar (function) — recebe o valor da faixa escolhida.
-export default function FiltroPreco({ onFiltrar }) {
+export function FiltroPreco({ onFiltrar }) {
   return (
     <div>
       <label htmlFor="faixa">Faixa de preço</label>

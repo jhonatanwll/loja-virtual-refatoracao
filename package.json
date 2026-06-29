@@ -3,6 +3,13 @@
   "version": "1.0.0",
   "description": "Codigo-base da atividade de Refatoracao + Testes (RTL) - UC Teste de Sistemas (DESI).",
   "private": true,
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview",
+    "test": "jest",
+    "test:watch": "jest --watch"
+  },
   "dependencies": {
     "react": "18.3.1",
     "react-dom": "18.3.1"
