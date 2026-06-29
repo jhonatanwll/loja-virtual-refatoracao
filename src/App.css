@@ -1,0 +1,87 @@
+.loja {
+  max-width: 960px;
+  margin: 0 auto;
+  padding: 0 16px 48px;
+}
+
+.loja header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 16px 0;
+  border-bottom: 2px solid #c95820;
+}
+
+.loja header h1 {
+  color: #c95820;
+  margin: 0;
+}
+
+.loja nav a {
+  margin-left: 16px;
+  color: #2b2b2b;
+  text-decoration: none;
+}
+
+.selo-frete {
+  display: inline-block;
+  background: #2e7d32;
+  color: #fff;
+  padding: 6px 12px;
+  border-radius: 999px;
+  font-size: 14px;
+  margin: 16px 0;
+}
+
+.vitrine-topo {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 16px;
+  align-items: center;
+  margin-bottom: 24px;
+}
+
+.grade-produtos {
+  list-style: none;
+  padding: 0;
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+  gap: 16px;
+}
+
+.item-produto {
+  background: #fff;
+  border: 1px solid #e0e0e0;
+  border-radius: 12px;
+  padding: 16px;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.tag-categoria {
+  align-self: flex-start;
+  background: #ececec;
+  border-radius: 6px;
+  padding: 2px 8px;
+  font-size: 13px;
+}
+
+.preco {
+  font-weight: 700;
+  color: #c95820;
+}
+
+.acordeao,
+.abas,
+.newsletter {
+  background: #fff;
+  border: 1px solid #e0e0e0;
+  border-radius: 12px;
+  padding: 16px;
+  margin-top: 24px;
+}
+
+.abas-botoes button {
+  margin-right: 8px;
+}
